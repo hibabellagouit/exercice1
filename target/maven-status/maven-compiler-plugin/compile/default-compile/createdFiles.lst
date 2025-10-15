@@ -1,0 +1,11 @@
+ma\projet\classes\LigneCommandeProduit.class
+ma\projet\classes\Produit.class
+ma\projet\classes\Commande.class
+ma\projet\util\HibernateUtil.class
+ma\projet\classes\Categorie.class
+ma\projet\services\ProduitServices.class
+ma\projet\services\LigneCommandeProduitServices.class
+ma\projet\test\TestMain.class
+ma\projet\services\CommandesServices.class
+ma\projet\dao\IDao.class
+ma\projet\services\CategoriesServices.class
